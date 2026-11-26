@@ -46,6 +46,7 @@ export const afterlayerCaseStudyIt: AfterlayerCaseStudy = {
       list: ["Come si configura?", "Posso lavarlo?", "Quale ricambio serve?", "È coperto dalla garanzia?", "Si può riparare?", "Cosa succede a fine vita?"]
     },
     {
+      visual: "afterlayer-lifecycle",
       eyebrow: "05 — Modello di prodotto",
       title: "Il prodotto fisico è diventato l’oggetto organizzatore.",
       paragraphs: [

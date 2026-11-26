@@ -46,6 +46,7 @@ export const afterlayerCaseStudyTr: AfterlayerCaseStudy = {
       list: ["Nasıl kurulur?", "Yıkanabilir mi?", "Hangi yedek parça gerekir?", "Garanti kapsamında mı?", "Onarılabilir mi?", "Ömrünün sonunda ne yapılır?"]
     },
     {
+      visual: "afterlayer-lifecycle",
       eyebrow: "05 — Ürün modeli",
       title: "Fiziksel ürün, düzenleyici nesneye dönüştü.",
       paragraphs: [

@@ -53,7 +53,7 @@ export type ProjectSection = {
   paragraphs?: string[];
   list?: string[];
   quote?: string;
-  visual?: "fragmentation" | "workspace" | "trust" | "schema" | "ingestion" | "matching" | "eligibility" | "information-system" | "writing-intents" | "result-hierarchy" | "evidence" | "query-flow" | "platforms" | "design-system";
+  visual?: "afterlayer-lifecycle" | "fragmentation" | "workspace" | "trust" | "schema" | "ingestion" | "matching" | "eligibility" | "information-system" | "writing-intents" | "result-hierarchy" | "evidence" | "query-flow" | "platforms" | "design-system";
 };
 
 export function isLocale(value: string): value is Locale {

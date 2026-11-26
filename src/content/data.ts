@@ -880,7 +880,7 @@ export const articles: Record<Locale, Article[]> = { en: makeArticles("en"), it:
 
 const projectBase = [
   { slug: "lexhero", name: "LexHero", year: 2026, featured: true, role: "Product direction, experience design and communication", services: ["Product strategy", "Experience design", "Positioning"], status: "In development" },
-  { slug: "afterlayer", name: "Afterlayer", year: 2026, featured: false, role: "Founder, Product Designer and Product Strategist", services: ["Product strategy", "Experience design", "AI-assisted content workflows", "MVP definition"], status: "2026–ongoing" },
+  { slug: "afterlayer", name: "Afterlayer", externalUrl: "https://www.afterlayer.eu/", year: 2026, featured: false, role: "Founder, Product Designer and Product Strategist", services: ["Product strategy", "Experience design", "AI-assisted content workflows", "MVP definition"], status: "2026–ongoing" },
   { slug: "concoro", name: "Concoro", year: 2026, featured: false, role: "Founder, Product Designer and Product Strategist", services: ["Product strategy", "Information architecture", "AI systems"], status: "Ongoing" },
   { slug: "ludwig-guru", name: "Ludwig.guru", year: 2024, featured: false, role: "Lead UX/UI Designer", services: ["Product and UX strategy", "Cross-platform experience", "Design system"], status: "Ongoing" },
 ] as const;
